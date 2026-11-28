@@ -1,0 +1,1 @@
+"""ChromeDiff modular application."""
